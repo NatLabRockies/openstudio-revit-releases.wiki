@@ -79,9 +79,3 @@ Version |	Released |		Revit |	OpenStudio |	EnergyPlus
 0.0.4 |	2018-10-18	|	 |		
 0.0.5 |	2018-10-18	|	 |		
 0.0.6 |	2018-10-18	|	 |		
-
-
-
-# Developer Documentation
-
-🏗️ 
