@@ -1,5 +1,3 @@
-# Version History
-
 Version |	Released |		Revit |	OpenStudio |	EnergyPlus
 :- |	:- | :- |	:- |	:-
 1.1.8 |	2024-01-09	|	2026 |		
